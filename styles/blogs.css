@@ -1,0 +1,15 @@
+nav li a{
+ text-decoration: none;
+}
+nav li {
+  display: inline;
+  margin-right: 30px;
+  list-style: none;
+ 
+}
+nav li :hover{
+  background-color: violet ;
+}
+footer{
+  text-align: center;
+}
